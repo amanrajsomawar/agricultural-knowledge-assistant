@@ -1,0 +1,16 @@
+Question,Expected,Predicted,Top Similarity,Correct,Top Source,Top Page
+What is integrated nutrient management?,answerable,answerable,0.6884,True,textbook_of_agronomy.pdf,471
+What are the benefits of organic fertilizers?,answerable,answerable,0.714,True,textbook_of_agronomy.pdf,730
+How can farmers improve soil fertility?,answerable,answerable,0.6579,True,farmers_handbook.pdf,6
+What are the principles of sustainable agriculture?,answerable,answerable,0.7468,True,textbook_of_agronomy.pdf,720
+What are the different methods of irrigation?,answerable,answerable,0.7723,True,textbook_of_agronomy.pdf,383
+What is the importance of crop rotation?,answerable,answerable,0.7866,True,textbook_of_agronomy.pdf,203
+What are the benefits of green manure?,answerable,answerable,0.708,True,textbook_of_agronomy.pdf,654
+What is the importance of soil testing?,answerable,answerable,0.6519,True,textbook_of_agronomy.pdf,472
+What occupational safety practices should farmers follow?,answerable,answerable,0.7098,True,farmers_handbook.pdf,129
+What are the advantages of integrated farming systems?,answerable,answerable,0.7028,True,textbook_of_agronomy.pdf,701
+Who won the FIFA World Cup in 2022?,unanswerable,unanswerable,0.2752,True,textbook_of_agronomy.pdf,776
+What is the capital of Japan?,unanswerable,unanswerable,0.3121,True,textbook_of_agronomy.pdf,225
+Who invented the telephone?,unanswerable,unanswerable,0.4398,True,textbook_of_agronomy.pdf,56
+What is the current price of Bitcoin?,unanswerable,unanswerable,0.3012,True,textbook_of_agronomy.pdf,540
+Who is the CEO of Google?,unanswerable,unanswerable,0.3188,True,farmers_handbook.pdf,6
